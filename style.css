@@ -1,0 +1,139 @@
+/* this is for desktop */
+@media(min-width:769px)
+{
+body
+{
+    color: white;
+    background-color: lightskyblue;
+    text-align: center;
+    padding: 20px;
+}
+h1{
+    margin: 0;
+    text-align: center;
+    font-size: 80px;
+
+}
+h2{
+    margin: 0;
+    text-align: center;
+    font-size: 40px;
+}
+h3
+{
+     margin: 0;
+    text-align: center;
+    font-size: 20px;
+}
+p
+{
+    font-size: 20px;
+}
+li
+{
+    font-size: 20px;
+}
+
+.tablet
+{
+display: none;
+}
+.mobile
+{
+display: none;
+}
+}
+
+
+
+
+/*this is for tablet */
+@media(min-width:481px) and (max-width:768px)
+{
+body
+{
+    color: greenyellow;
+    background-color: black;
+    text-align: center;
+    padding: 20px;
+}
+h1{
+    margin: 0;
+    text-align: center;
+    font-size: 80px;
+
+}
+h2{
+    margin: 0;
+    text-align: center;
+    font-size: 40px;
+}
+h3
+{
+     margin: 0;
+    text-align: center;
+    font-size: 20px;
+}
+p
+{
+    font-size: 20px;
+}
+li
+{
+    font-size: 20px;
+}
+.mobile{
+    display: none;
+}
+.desktop
+{
+    display: none;
+}
+}
+
+/* this is for mobile */
+
+@media(max-width:480px)
+{
+body
+{
+    color: purple;
+    background-color: black;
+    text-align: center;
+    padding: 20px;
+}
+h1{
+    margin: 0;
+    text-align: center;
+    font-size: 80px;
+
+}
+h2{
+    margin: 0;
+    text-align: center;
+    font-size: 40px;
+}
+h3
+{
+     margin: 0;
+    text-align: center;
+    font-size: 20px;
+}
+p
+{
+    font-size: 20px;
+}
+li
+{
+    font-size: 20px;
+}
+.desktop{
+    display: none;
+}
+.tablet{
+    display: none;
+}
+
+}
+/*  */
+/*  */
